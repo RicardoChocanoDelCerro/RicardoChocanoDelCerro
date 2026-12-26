@@ -31,12 +31,9 @@ Trabajo como System Simulation Engineer en Capgemini Engineering, en un proyecto
 - [Optimal Design of Electromagnetic Field Exposure Maps in Large Areas](https://doi.org/10.1016/j.eiar.2024.107525). *Environmental Impact Assessment Review*, 2024.
 - *Time-Series Analysis and Cross-System Comparison of Mobile Telephony Service Exposure*. Aceptada en EuCAP 2027 (Düsseldorf).
 
-## Repositorios públicos
+## Código
 
-- [NIRS](https://github.com/RicardoChocanoDelCerro/NIRS): mapas interactivos de visibilidad desde estaciones base a partir de un modelo de elevación.
-- [asteriskConfiguration](https://github.com/RicardoChocanoDelCerro/asteriskConfiguration): centralita Asterisk con extensiones SIP, buzón de voz, IVR y conferencias.
-
-La mayor parte de mi trabajo está en repositorios privados porque forma parte de investigaciones en curso.
+Mis repositorios son privados porque forman parte de investigaciones y proyectos en curso.
 
 ## Contacto
 
